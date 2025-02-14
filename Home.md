@@ -18,9 +18,9 @@
 <br>
 
 ## 📜 S.A (Staring Assignments)
-### [API 명세서](http://)
-### [테이블 명세서](http://)
-### [ERD](http://)
+### [API 명세서](https://github.com/4S1JIN/s1jin-delivery/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
+### [테이블 명세서](https://github.com/4S1JIN/s1jin-delivery/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94-%EB%AA%85%EC%84%B8%EC%84%9C)
+### [ERD](https://github.com/4S1JIN/s1jin-delivery/wiki/ERD)
 
 <br>
 
