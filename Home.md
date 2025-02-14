@@ -24,4 +24,4 @@
 
 <br>
 
-## 🛠️ [Git Convention](http://)
+## 🛠️ [Git Convention](https://github.com/4S1JIN/s1jin-delivery/wiki/Git-Convention)
