@@ -1,3 +1,8 @@
+## 인증
+| 기능 | Method | URL |
+|------|------|------|
+| 회원가입 | POST | /api/sing-up |
+| 로그인 | POST | /api/sing-in |
 
 ### 유저
 | 기능 | Method | URL |
