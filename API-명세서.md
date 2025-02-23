@@ -50,9 +50,12 @@
 ### 결제
 | 기능 | Method | URL |
 |------|------|------|
-| 결제 요청 | POST | /api/payments |
 | 결제 내역 조회 | GET | /api/payments |
 | 결제 상세 조회| GET | /api/payments/{payment_id} |
+| 결제 요청 | POST | /api/payments |
+| 결제 취소 | PUT | /api/payments/{payment_id} |
+| 결제 삭제| DELETE | /api/payments/{payment_id} |
+
 
 ### 리뷰
 | 기능 | Method | URL |
