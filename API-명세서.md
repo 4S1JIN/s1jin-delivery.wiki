@@ -58,6 +58,7 @@
 | 주인 결제 상세 조회| GET | /api/owner/payments/{payment_id} |
 | 주인 결제 취소 | PUT | /api/owner/payments/{payment_id} |
 | 관리자 결제 내역 조회 | GET | /api/admin/payment |
+| 관리자 결제 내역 검색 | GET | /api/admin/payment/search |
 | 관리자 결제 상세 조회| GET | /api/admin/payments/{payment_id} |
 | 관리자 결제 삭제 | DELETE | /api/admin/payments/{payment_id} |
 
