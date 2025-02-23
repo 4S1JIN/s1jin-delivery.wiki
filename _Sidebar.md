@@ -10,3 +10,7 @@
 </ul>
 
 ## <a href="https://github.com/4S1JIN/s1jin-delivery/wiki/Git-Convention">🛠️ Git Convention</a> </h1>
+
+## <a href="https://github.com/4S1JIN/s1jin-delivery/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85">🚨 트러블 슈팅</a> </h1>
+
+## <a href="https://github.com/4S1JIN/s1jin-delivery/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85">🧭 테스트 코드 전략</a> </h1>
