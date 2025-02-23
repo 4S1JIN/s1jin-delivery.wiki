@@ -38,3 +38,9 @@ git clone https://github.com/4S1JIN/s1jin-delivery.git
 <br>
 
 ## 🛠️ [Git Convention](https://github.com/4S1JIN/s1jin-delivery/wiki/Git-Convention)
+<br>
+
+## 🚨 [트러블 슈팅](https://github.com/4S1JIN/s1jin-delivery/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
+<br>
+
+## 🧭 [테스트 코드 작성 전략](https://github.com/4S1JIN/s1jin-delivery/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1-%EC%A0%84%EB%9E%B5)
