@@ -14,7 +14,7 @@
 ## <a href="https://github.com/4S1JIN/s1jin-delivery/wiki/%F0%9F%9A%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85">🚨 트러블 슈팅</a> </h1>
 <ul>
 <li><a href="https://github.com/4S1JIN/s1jin-delivery/wiki/%F0%9F%93%8C-Argument-Resolver-%EC%A0%81%EC%9A%A9">📌 Argument Resolver 적용</a></li>
-<li><a href="">📌 진영님트러블슈팅</a></li>
+<li><a href="">📌 같은 앤드포인트 호출에 대해 권한 별 다른 결과 응답하기</a></li>
 </ul>
 
 ## <a href="https://github.com/4S1JIN/s1jin-delivery/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1-%EC%A0%84%EB%9E%B5">🧭 테스트 코드 작성 전략</a> </h1>
