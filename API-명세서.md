@@ -50,11 +50,16 @@
 ### 결제
 | 기능 | Method | URL |
 |------|------|------|
-| 결제 내역 조회 | GET | /api/payments |
-| 결제 상세 조회| GET | /api/payments/{payment_id} |
-| 결제 요청 | POST | /api/payments |
-| 결제 취소 | PUT | /api/payments/{payment_id} |
-| 결제 삭제| DELETE | /api/payments/{payment_id} |
+| 고객 결제 내역 조회 | GET | /api/customer/payments |
+| 고객 결제 상세 조회| GET | /api/customer/payments/{payment_id} |
+| 고객 결제 요청 | POST | /api/customer/payments |
+| 고객 결제 취소 | PUT | /api/customer/payments/{payment_id} |
+| 주인 결제 내역 조회 | GET | /api/owner/payments/shops{shop_id} |
+| 주인 결제 상세 조회| GET | /api/owner/payments/{payment_id} |
+| 주인 결제 취소 | PUT | /api/owner/payments/{payment_id} |
+| 관리자 결제 내역 조회 | GET | /api/admin/payment |
+| 관리자 결제 상세 조회| GET | /api/admin/payments/{payment_id} |
+| 관리자 결제 삭제 | DELETE | /api/admin/payments/{payment_id} |
 
 
 ### 리뷰
