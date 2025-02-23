@@ -13,7 +13,7 @@
 
 ## <a href="https://github.com/4S1JIN/s1jin-delivery/wiki/%F0%9F%9A%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85">🚨 트러블 슈팅</a> </h1>
 <ul>
-<li><a href="https://github.com/4S1JIN/s1jin-delivery/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C">📌 Argument Resolver 적용</a></li>
+<li><a href="https://github.com/4S1JIN/s1jin-delivery/wiki/%F0%9F%93%8C-Argument-Resolver-%EC%A0%81%EC%9A%A9">📌 Argument Resolver 적용</a></li>
 <li><a href="">📌 진영님트러블슈팅</a></li>
 </ul>
 
