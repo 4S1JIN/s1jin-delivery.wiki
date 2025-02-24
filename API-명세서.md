@@ -1,17 +1,17 @@
 ## 인증
 | 기능 | Method | URL |
 |------|------|------|
-| 회원가입 | POST | /api/sing-up |
+| 회원가입 | POST | /api/sign-up |
+| 회원 추가 | POST | /api/admin/sign-up |
 | 로그인 | POST | /api/sing-in |
+| 토큰 재발급 | POST | /api/sign-refresh |
 
 ### 유저
 | 기능 | Method | URL |
 |------|------|------|
 | 유저 마이페이지 조회 | GET | /api/members/me |
 | 유저 마이페이지 수정 | PUT | /api/memebers/me |
-| 유저 주문내역 | GET | /api/members/me/orders |
 | 유저 리뷰내역 | GET | /api/members/me/reviews |
-| 유저 찜한 가게 | GET | /api/members/me/favorites |
 | 유저 주소목록 조회 | GET | /api/memebers/address |
 | 유저 주소목록 추가 | POST | /api/members/address |
 | 유저 주소목록 수정 | PUT | /api/members/address/{address_id} |
@@ -21,11 +21,16 @@
 ### 주문
 | 기능 | Method | URL |
 |------|------|------|
-| 주문 요청 | POST | /api/orders|
-| 주문 취소 | PUT | /api/orders/{order_id}/cancel|
+| 비대면 주문 요청 | POST | /api/customer/orders|
+| 요청 주문 수락(Owner 권한) | POST | /api/owner/orders/{orderId}|
+| 대면 주문 | POST | /api/owner/orders|
+| 주문 생성(Manager 권한) | POST | /api/manager/orders|
+| 주문 취소 | POST | /api/orders/{order_id}/cancel|
 | 주문 상세 조회 | GET | /api/orders/{order_id}|
-| 주문 내역 조회 | GET | /api/orders|
-| 주문 내역 삭제 (단건)| DELETE | /api/orders/{order_id}|
+| 회원 주문 내역 조회 | GET | /api/orders|
+| 가게 주문 내역 검색(Owener 권한) | GET | /api/owner/orders|
+| 조건 주문 내역 검색(Manager 권한) | GET | /api/manager/orders|
+| 주문 삭제(Manager 권한)| DELETE | /api/manager/{order_id}|
 
 ### 가게
 | 기능 | Method | URL |
@@ -40,12 +45,12 @@
 ### 메뉴
 | 기능 | Method | URL |
 |------|------|------|
-| 메뉴 목록 조회 | GET | /api/shops/{shop_id}/menus|
-| 메뉴 상세 조회 | GET | /api/shops/{shop_id}/menus/{menu_id}|
-| 메뉴 등록 | POST | /api/shops/{shop_id}/menus|
-| 메뉴 수정 | PUT | /api/shops/{shop_id}/menus/{menu_id}|
-| 메뉴 삭제 | DELETE | /api/shops/{shop_id}/menus/{menu_id}|
-| 메뉴 검색 | GET | /api/shops/menus/{menu_id}/search?keyword|
+| 메뉴 목록 조회 | GET | /api/menus?shopId={shop_id}|
+| 메뉴 상세 조회 | GET | /api/menus/{menu_id}|
+| 메뉴 등록 | POST | /api/menus|
+| 메뉴 수정 | PUT | /api/menus/{menu_id}|
+| 메뉴 삭제 | DELETE | /api/menus/{menu_id}|
+| 메뉴 검색 | GET | /api/menus/{menu_id}/search?keyword|
 
 ### 결제
 | 기능 | Method | URL |
@@ -75,6 +80,7 @@
 ### 관리자
 | 기능 | Method | URL |
 |------|------|------|
-| 관리자 주문 내역 조회 | GET | /api/admin/orders |
+| 유저 목록 조회 | GET | /api/admin/members |
+| 관리자 유저 권한 변경 | PUT | /api/admin/members/{member_id} |
 
 
